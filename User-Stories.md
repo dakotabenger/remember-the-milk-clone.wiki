@@ -9,7 +9,7 @@ As an unauthorized user, I want to be able to login to the website via a form, s
   > User will login via /login route
 
 * Where should the user be redirected after login?
-  > User will be redirected to the / homepage
+  > User will be redirected to the /all page
 
 * Will we allow OAuth authentication via a third party?
 > Not yet -- maybe in a future story
@@ -35,9 +35,9 @@ As an unauthorized user, I want to be able to login to the website via a form, s
 3. When I try to fill out the form with an email that doesn't exist in the system and press Enter or press the "Login" button
 * Then at the top of the form, I will see a red message Invalid Login :( please try again.
 4. When I try to fill out the form with a valid email and password and press press Enter or press the "Login" button
-* Then I will be redirected to the homepage at the / route.
+* Then I will be redirected to the all page at the /all route.
 5. Given that I am a logged-in user
-* When I refresh the homepage at the / route
+* When I refresh the all page at the /all route
 * Then I will still be logged in
 6. Given that I am a logged-out user
 * When I try to navigate to the homepage at the / route
