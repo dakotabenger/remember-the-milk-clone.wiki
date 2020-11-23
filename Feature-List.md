@@ -6,3 +6,5 @@ Our Remember the Milk Clone will have the following features:
 4. Search
 5. Bonus: Autocomplete SmartAdd of task properties
 6. Bonus: Subtasks
+7. Sign Up
+8. Login 
