@@ -83,7 +83,7 @@ As an unauthorized user I want to be able to sign up to the website via a form s
 # Bonus: Subtasks
 
 # Create Subtasks
-As an authorized user, I want to break down a single large task into its smaller steps.
+As an authorized user, I want to break down a large task into its smaller components.
 
 ## Questions
 * Will I be able to add subtasks to a subtask?
@@ -94,6 +94,12 @@ As an authorized user, I want to break down a single large task into its smaller
 
 * What information can I include as a subtask?
     > Any information that can be entered into the task field can be entered into the subclass field.
+
+* Will there be a maximum amount of subtasks that can be entered for each task?
+    > No.
+
+* Is the subtask a mandatory field?
+    > No.
 
 ## Acceptance Critera
 1. When the subtask is not given a name...
@@ -139,6 +145,23 @@ As an authorized user, I want to be able to update the name of the subtask as we
     * The user will receive an error message.
 
 # View Subtasks
+As an authorized user, I want to be able to see the subtasks that make up a specific task.
+
+## Questions
+* How will I be able to see the subtask?
+    > The subtasks will become visible after clicking on the main parent task.
+* Will I be able to see previously completed subtasks?
+    > Yes. Subtasks will be visible and will be crossed out. 
+
+# Acceptance Criteria
+1. When I finish a subtask and press the checkbox...
+* The text will become crossed out.
+
+2. When the parent task is completed but a subtask is not...
+* No changes to the state of the subtasks
+
+3. When all of the subtasks are marked completed...
+* No changes to the state of the parent task.
 
 <!-- end Jerzy's part  -->
 
