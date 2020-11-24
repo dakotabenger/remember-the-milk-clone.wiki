@@ -226,3 +226,41 @@ As an authorized user, I want to be able to change the view of my list template 
 
 
 <!-- End Ari's part -->
+
+<!-- Start Arjun's part -->
+
+# Search Tasks	
+ As an authorised user, I want to search for a task, so that I can access my task.
+
+## Questions  
+Will the user have a search bar to enter a task?
+User will have a search bar to enter task.
+  What routes should will be used for the search?
+User will search via search bar and search button.
+  Where should the user be redirected after the search?
+User will be redirected to the task that matches input. 
+
+## Acceptance Criteria 
+Given: The user has navigated to the search bar in the home page
+When: The user inputs task
+Then: The webpage redirects to specified task
+
+
+
+# Search Lists
+As an authorised user, I want to search for a list, so that I can access my list.
+
+## Questions
+Will the user have a search bar to enter a list?
+User will have a search bar to enter list.
+  What routes should will be used for the search?
+User will search via search bar and search button.
+  Where should the user be redirected after the search?
+User will be redirected to the list that matches the input.
+
+## Acceptance Criteria
+Given: The user has navigated to the search bar in the home page
+When: The user inputs list
+Then: The webpage redirects to specified list
+
+<!-- End Arjun's part -->
