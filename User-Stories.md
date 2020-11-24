@@ -141,3 +141,65 @@ As an authorized user, I want to be able to update the name of the subtask as we
 # View Subtasks
 
 <!-- end Jerzy's part  -->
+
+<!-- Start Ari's part -->
+
+# Create Lists
+As an authorized user, I want to be able to create personal to do lists so that I can remember the tasks I need to complete.
+
+## Questions
+* What types of lists will the user be able to create?
+    > The user will be able to create lists for different days, as well as separate lists for their personal task and work related tasks.
+* Will other user be able to view my list?
+    > Other users will only be able to view lists that have been shared with them.
+
+# Acceptance Criteria
+1. When a user creates a list...
+    * the list will be available for them to view under their lists.
+2. When a user shares a list with another user.
+    * The list will automatically be shares with the other user.
+
+
+# Deleting Lists
+As an authorized user, I want to be able to delete lists, so that I can get rid of lists that I am no longer using.
+
+## Questions
+* Will there be a way to recover lists the user has deleted?
+    > There will not be a way to recover lists deleted by the user.
+* Will lists that are shared be deleted for both users?
+    > Lists that are shared between two users will still be available to the user who didn’t delete the list.
+
+## Acceptance Criteria
+1. When a user list is deleted...
+    * Then the user will permanantly no longer be able to view the deleted list.
+
+# Updating Lists
+As an authorized user, I want to be able to update my pre-existing lists so that I can add tasks to my lists as I think of them.
+
+## Questions
+* How much to do I have to be able to update a preexisting list?
+    > A user can update a preexisting list at anytime.
+* How many updates can a user make to a list?
+    > As many as they would like.
+* Who is able to update shared lists?
+    > Each user with access to a shared list will be able to update features on the shared list.
+
+## Acceptance Criteria
+1. When a user updates a list, the update will show on the list...
+    * Instantly.
+
+# List Templates
+As an authorized user, I want to be able to change the view of my list template so that my list can be more cohesive with the general schema of my computer.
+
+## Questions
+* What types of list view options will the user have?
+> The user will be able to choose from either a dark or light list schema
+
+## Acceptance Criteria
+1. When a user chooses a dark theme template...
+    * Their list will display using the theme they have chosen.
+2. When a user chooses a light theme template...
+    * Their list will display using the theme they have chosen.
+
+
+<!-- End Ari's part -->
