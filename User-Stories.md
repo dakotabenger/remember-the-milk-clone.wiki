@@ -71,3 +71,73 @@ As an unauthorized user I want to be able to sign up to the website via a form s
 * When I refresh the homepage at the / route
 * Then I will still be logged in
 
+
+
+
+
+
+
+
+<!-- Jerzy's Portion Start -->
+
+# Bonus: Subtasks
+
+# Create Subtasks
+As an authorized user, I want to break down a single large task into its smaller steps.
+
+## Questions
+* Will I be able to add subtasks to a subtask?
+    > No.
+
+* Will I be able to attach files to the subtask?
+    > No.
+
+* What information can I include as a subtask?
+    > Any information that can be entered into the task field can be entered into the subclass field.
+
+## Acceptance Critera
+1. When the subtask is not given a name...
+    * You will receive an error message of "subtask name required."
+2. When a subtask is created without indicating the parent class...
+    * You will receive an error message of "Parent task required."
+3. When the subtask name is greater than 250 characters.
+    * You will receive an error message of "Subtask name is greater than 250 characters."
+4. Given that the subtask is submitted within acceptable parameters...
+    * The subtask will appear under the main task
+
+# Delete Subtasks
+As an authorized user, I want to be able to delete a subtask individually, or through cascade deletion if the parent item is removed.
+## Questions
+* Will there be a delete button under each subtask?
+    > Yes
+* Where will the delete button reside?
+    > Immediately to the right of the subtask.
+* Will there be confirmation for deleting the subtask?
+    > Not explicitly. The subtask will no longer be visible.
+* What will happen if the parent task is deleted?
+    > The associated subtasks will be removed via cascade deletion.
+
+## Acceptance Criteria
+1. When I attempt to delete an invalid subtask.
+    * An error will occur
+
+# Update Subtasks
+As an authorized user, I want to be able to update the name of the subtask as well as indicate if the subtask has been completed.
+
+## Questions
+* How will a completed subtask be indicated?
+    > The user will click a checkbox, and the subtask will then have strikethrough text.
+* Will I be able to edit the content of my subtask?
+    > Yes, you will be able to edit the text. 
+* Will there be an edit button?
+    > No, you will be able to select the text to edit
+
+## Acceptance Criteria
+1. When I completely remove the text from the subtask...
+    * The subtask will be treated as if it were deleted.
+2. When the updated subtask is greater than 250 characters...
+    * The user will receive an error message.
+
+# View Subtasks
+
+<!-- end Jerzy's part  -->
