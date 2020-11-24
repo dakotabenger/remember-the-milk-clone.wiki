@@ -235,15 +235,15 @@ As an authorized user, I want to be able to change the view of my list template 
 ## Questions  
 Will the user have a search bar to enter a task?
 User will have a search bar to enter task.
-  What routes should will be used for the search?
+>  What routes should will be used for the search?
 User will search via search bar and search button.
-  Where should the user be redirected after the search?
+>  Where should the user be redirected after the search?
 User will be redirected to the task that matches input. 
 
 ## Acceptance Criteria 
-Given: The user has navigated to the search bar in the home page
-When: The user inputs task
-Then: The webpage redirects to specified task
+1. Given: The user has navigated to the search bar in the home page
+2. When: The user inputs task
+3. Then: The webpage redirects to specified task
 
 
 
@@ -253,14 +253,32 @@ As an authorised user, I want to search for a list, so that I can access my list
 ## Questions
 Will the user have a search bar to enter a list?
 User will have a search bar to enter list.
-  What routes should will be used for the search?
+> What routes should will be used for the search?
 User will search via search bar and search button.
-  Where should the user be redirected after the search?
+>  Where should the user be redirected after the search?
 User will be redirected to the list that matches the input.
 
 ## Acceptance Criteria
-Given: The user has navigated to the search bar in the home page
-When: The user inputs list
-Then: The webpage redirects to specified list
+1. Given: The user has navigated to the search bar in the home page
+2. When: The user inputs list
+3. Then: The webpage redirects to specified list
+
+
+# SmartAdd 
+As an authorised user, I want to use SmartAdd to add task properties with specified words, so that I can access specific task properties.
+
+## Questions  
+Will the user have an add icon to add specified task properties?
+User will have an add button to add task properties.
+> How will the user specify what task properties they want to add?
+User will specify words that they want and words they don’t want.
+> Where should the user be redirected after the add?
+User will be redirected to specific task properties.
+
+## Acceptance Criteria
+1. Given: The user has navigated to the smart list icon 
+2. When: The user inputs words they want and words they don’t want for task properties 
+3. Then: The webpage redirects to specified task properties
+
 
 <!-- End Arjun's part -->
