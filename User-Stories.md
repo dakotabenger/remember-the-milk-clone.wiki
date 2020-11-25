@@ -71,6 +71,63 @@ As an unauthorized user I want to be able to sign up to the website via a form s
 * When I refresh the homepage at the / route
 * Then I will still be logged in
 
+# Create Tasks
+
+As a registered user I want to be able to create tasks so that I remember the stuff I have to do.
+
+## Questions
+
+* Will an unauthorized user be able to create tasks?
+> No.
+
+## Acceptance Criteria
+
+1. Given that I am an authorized user what happens when I try to create a task
+* A new task will be shown on the proper lists and on the /all route
+2. Given that I am an unauthorized user what happens when I try to create a task
+* User will be redirected to /login
+
+
+# Delete Tasks
+
+As a authorized user I want to be able to delete tasks so that they don't show up when they are finished
+
+## Questions 
+* How will you delete tasks?
+> There will be a button to delete
+
+## Acceptance Criteria
+
+1. Given that I am an authorized user, what happens when I delete a task
+* You will be redirected to the page you were already on.
+
+# Update Tasks
+As a user I would like to update tasks so that my tasks are able to be corrected for mistakes
+## Questions 
+* How will you update tasks?
+> There will be an edit tasks button.
+
+## Acceptance Criteria 
+1. Given an authorized user, when the delete button is clicked
+* Then the task will be deleted and the page will be reloaded
+
+# View Tasks 
+As a user I would like to view all tasks so that I know what needs to be done 
+
+## Questions
+* Will there be more then one route to view tasks?
+> Yes there will be a /all route, an /list/:id route, and an /tag/:id route 
+
+## Acceptance Criteria
+
+# List Summary
+As a user I would like to be able to see a summary of a list so that I can get an idea of its contents.
+
+## Questions
+* What will be displayed in the list summary?
+> It's description, time, number of tasks and number of tasks completed.
+
+## Acceptance Criteria
 
 
 
