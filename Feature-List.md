@@ -1,9 +1,9 @@
 Our Remember the Milk Clone will have the following features:
 
 1. Tasks
-   * Create Tasks
-   * Delete Tasks
-   * Update Tasks
+   * Create Tasks (Ajax/API)
+   * Delete Tasks (Ajax/API)
+   * Update Tasks (Ajax/API)
    * Assign Tasks to Lists
    * Default Tasks
    * Share Tasks
