@@ -1,16 +1,15 @@
 |Verb | Path	|Description|
 |------|--------|------------|
 |Tasks		
-|POST	|/tasks/	|Create new tasks|
-|DELETE	|/tasks/	|Delete all tasks|
-|DELETE	|/tasks/1	|Delete a specific task|
-|PATCH	|/tasks/1	|Update specified task|
-|POST	|/tasks/1/lists/2|	Assign tasks 1 to list with id 2|
-|PUT	|/tasks/1	|Default to original task|
-|GET	|/task/1	|Share specified task|
-|GET	|/tasks/	|Share all tasks|
-|GET	|/tasks/	|View all tasks|
-|GET	|/task/1	|View a specific task|
+|POST	|api/tasks/	|Create new tasks|
+|DELETE	|api/tasks/	|Delete all tasks|
+|DELETE	|api/tasks/1	|Delete a specific task|
+|PATCH	|api/tasks/1	|Update specified task|
+|POST	/tasks/1/lists/2|	Assign tasks 1 to list with id 2|
+|PUT	|api/tasks/1	|Default to original task|
+|GET	|api/task/1	|Share specified task|
+|GET	|api/tasks/	|View all tasks|
+|GET	|api/task/1	|View a specific task|
 |Lists		
 |POST	|/lists/	|Create new lists|
 |DELETE	|/lists/	|Delete all lists|
